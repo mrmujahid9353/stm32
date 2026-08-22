@@ -1,0 +1,1 @@
+An automated flood monitoring and early warning system built on the STM32 microcontroller platform. The system continuously measures water levels, rainfall intensity, and environmental parameters, processes threshold alerts locally, and transmits telemetry to a cloud IoT dashboard for real-time monitoring and emergency notifications.
