@@ -1,0 +1,11 @@
+Dependencies for Project 'FLLL', Target 'Target 1': (DO NOT MODIFY !)
+F (.\startup_stm32f10x_ld.s)(0x532C1642)(--cpu Cortex-M3 --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil_v5\ARM\RV31\INC-I C:\Keil_v5\ARM\CMSIS\Include-I C:\Keil_v5\ARM\Inc\ST\STM32F10x--list .\startup_stm32f10x_ld.lst --xref -o .\startup_stm32f10x_ld.o --depend .\startup_stm32f10x_ld.d)
+F (.\main.c)(0x6A2A312E)(-c --cpu Cortex-M3 -D__EVAL -g -O0 --apcs=interwork -I C:\Keil_v5\ARM\RV31\INC-I C:\Keil_v5\ARM\CMSIS\Include-I C:\Keil_v5\ARM\Inc\ST\STM32F10x-o .\main.o --omf_browse .\main.crf --depend .\main.d)
+I (C:\Keil_v5\ARM\Inc\ST\STM32F10x\stm32f10x.h)(0x532C1684)
+I (C:\Keil_v5\ARM\CMSIS\Include\core_cm3.h)(0x532C1AEA)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x51C7E87C)
+I (C:\Keil_v5\ARM\CMSIS\Include\core_cmInstr.h)(0x532C1AEA)
+I (C:\Keil_v5\ARM\CMSIS\Include\core_cmFunc.h)(0x532C1AEA)
+I (C:\Keil_v5\ARM\Inc\ST\STM32F10x\system_stm32f10x.h)(0x532C1682)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x51C7E87C)
+I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x51C7E87C)
